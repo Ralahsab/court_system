@@ -1,0 +1,3 @@
+CREATE DATABASE court_db;
+CREATE USER court WITH PASSWORD 'strong_pass';
+GRANT ALL PRIVILEGES ON DATABASE court_db TO court;
